@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1e202b;
+  color: #ffffff;
+}
+/* ========== Start Header ========== */
+
+.header-logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+nav.custom-navbar {
+  background-color: #1e202b;
+}
+
+nav.custom-navbar .nav-link,
+nav.custom-navbar .navbar-brand {
+  color: #fff;
+}
+.navbar-nav .nav-item {
+  padding: 0 10px;
+}
+.navbar-nav a.nav-link {
+  padding: 5px 20px !important;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-weight: 400;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.navbar-nav .nav-link.active,
+.navbar-nav a.nav-link:hover {
+  border-color: #009ad8;
+  color: #009ad8;
+}
+.navbar-toggler {
+  border: none;
+  color: #009ad8;
+  font-size: 15px;
+  padding: 10px;
+  transition: all 1 ease-in;
+}
+.navbar-toggler:focus {
+  border-radius: 50%;
+  box-shadow: none;
+  border: 2px solid #009ad8;
+}
+.navbar-toggler:hover {
+  border: 2px solid #009ad8;
+  border-radius: 50%;
+}
+
+/* ========== End Header ========== */
+
+/* ========== strat Main Layout ========== */
+.breadcrumb {
+  background-color: #262936;
+  padding: 10px 25px;
+  width: 100%;
+  border-radius: 40px;
+  color: #c9d1d9;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+.breadcrumb a {
+  color: #c9d1d9;
+  text-decoration: none;
+  margin-right: 5px;
+}
+
+.breadcrumb .active {
+  font-weight: bold;
+  color: #fff;
+}
+
+.empty {
+  height: 200px;
+}
+.card {
+  background-color: #262936;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.card p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  color: #c9d1d9;
+}
+
+.card i {
+  color: #00bfff;
+  margin-right: 10px;
+  min-width: 20px;
+}
+.contact-form h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.contact-form p {
+  font-size: 15px;
+  color: #c9d1d9;
+  margin-bottom: 30px;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+form .row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+form input,
+form textarea {
+  background-color: transparent;
+  border: 1px solid #30363d;
+  border-radius: 30px;
+  padding: 12px 20px;
+  color: #ffffff;
+  flex: 1;
+  min-width: 250px;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #00bfff;
+}
+form input:hover,
+form textarea:hover {
+  border-color: #00bfff;
+}
+
+form textarea {
+  border-radius: 20px;
+  height: 120px;
+  resize: none;
+  width: 100%;
+}
+
+form button {
+  background-color: #009ad8;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 30px;
+  border: 2px solid #009ad8;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  float: right;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1e202b;
+  color: #009ad8;
+  border: 2px solid #009ad8;
+}
+
+/* ========== Start Footer ========== */
+footer {
+  background-color: #262936;
+}
+
+/* ===== icon ===== */
+
+footer ul li {
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: 1px solid #009ad8;
+  color: #009ad8;
+  background-color: #1e202b;
+}
+
+footer ul li:hover {
+  color: #fff;
+  background-color: #009ad8;
+}
+
+footer .search-box {
+  background-color: #1e202b;
+  padding: 8px;
+  border-radius: 50px;
+  width: 100%;
+  height: 55px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(4px);
+}
+
+footer .search-input {
+  background-color: transparent;
+  border: none;
+  padding: 15px 25px;
+  flex-grow: 1;
+  font-size: 1.1rem;
+  color: #fff;
+}
+.search-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+footer .btn-find {
+  background-color: #009ad8;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 30px;
+  border: 2px solid #009ad8;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-find:hover {
+  background-color: #1e202b;
+  color: #009ad8;
+  border: 2px solid #009ad8;
+}
+
+/* ========== End Footer ========== */
+
+@media (max-width: 767px) {
+  .search .container{
+    padding: 0 22px !important;
+  }
+  .forecast-table {
+    position: relative;
+    min-height: 1000px;
+    margin-top: -100px;
+  }
+
+  .weather-cards {
+    position: absolute;
+    min-height: 1000px;
+    top: -120px;
+    left: 0;
+    transform: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0 15px;
+  }
+
+  .today-card,
+  .weather-card.day-3 {
+    border-radius: 10px !important;
+  }
+}

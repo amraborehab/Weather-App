@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ========== Strat Header ========== -->
+    <header>
+      <nav class="navbar navbar-expand-lg custom-navbar py-4">
+        <div class="container">
+          <div class="header-logo d-flex align-items-center">
+            <img src="./images/logo.png" class="logo-img me-3" alt="logo" />
+            <div class="text-logo">
+              <h4 class="text-white mb-0 fw-bold">Weather</h4>
+              <h6 class="text-secondary mt-1 mb-0">tagline goes here</h6>
+            </div>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon rounded rounded-5 text-bg-info"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto text-center">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html" id="nav-home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">News</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Live Cameras</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Photos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html" id="nav-contact"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- ========== End Header ========== -->
+    <!-- ========== Start main container ========== -->
+    <main>
+      <section class="search position-relative mb-4">
+        <div class="container py-2 px-5 position-relative z-2">
+          <div class="search-box d-flex justify-content-center mb-5">
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Find your location..."
+              id="searchInput"
+              autocomplete="off"
+            />
+            <button class="btn btn-find" id="searchBtn">Find</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="forecast-table">
+        <div class="container">
+          <div class="row g-0 weather-cards text-white">
+            <div class="col-md-4">
+              <div class="weather-card today-card">
+                <div class="header d-flex justify-content-between">
+                  <span>Thursday</span>
+                  <span>6 November</span>
+                </div>
+                <div class="content p-4">
+                  <h5 class="text-white">Select</h5>
+                  <h1 class="display-3 fw-bold">21.1°C</h1>
+                  <img src="./images/sunny.png" width="40" />
+                  <p class="text-primary mt-2">Clear</p>
+                  <div
+                    class="d-flex justify-content-between text-secondary mt-4"
+                  >
+                    <span
+                      ><img src="./images/icon-umberella.png" alt="umberella" />
+                      20%</span
+                    >
+                    <span
+                      ><img src="./images/icon-wind.png" alt="wind" /> 18
+                      km/h</span
+                    >
+                    <span
+                      ><img src="./images/icon-compass.png" alt="compass" />
+                      East</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="weather-card day-2">
+                <div class="header text-center">Friday</div>
+                <div class="content p-4 text-center">
+                  <img src="./images/cloudy-sun-icon.png" width="40" />
+                  <h4 class="text-white mt-2">30.7°C</h4>
+                  <div class="text-secondary">19.9°</div>
+                  <p class="text-primary mt-2">Fog</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="weather-card day-3">
+                <div class="header text-center">Saturday</div>
+                <div class="content p-4 text-center">
+                  <img src="./images/cloud-sun-icon.png" width="40" />
+                  <h4 class="text-white mt-2">32.8°C</h4>
+                  <div class="text-secondary">21.5°</div>
+                  <p class="text-primary mt-2">Partly Cloudy</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- ========== End main container ========== -->
+    <!-- ========== Start Footer ==========  -->
+    <footer class="py-4 ps-md-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-8">
+            <div class="search-box d-flex justify-content-center mb-5">
+              <input
+                type="text"
+                class="search-input"
+                placeholder="Enter your Email to subscribe..."
+              />
+              <button class="btn btn-find">Subscribe</button>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="inner">
+              <ul class="list-unstyled d-flex g-5">
+                <li class="me-2"><i class="fa-brands fa-facebook"></i></li>
+                <li class="me-2"><i class="fa-brands fa-twitter"></i></li>
+                <li class="me-2"><i class="fa-brands fa-google"></i></li>
+                <li class="me-2"><i class="fa-brands fa-pinterest"></i></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="text-white ps-2">
+          Copyright 2014 Company name. Designed by Themezy. All rights reserved
+        </p>
+      </div>
+    </footer>
+    <!-- ========== End Footer ==========  -->
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
